@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    {{ vite("resources/css/app.css") }}
+</head>
+<body class="bg-slate-50 min-h-screen flex items-center justify-center p-4">
+    <nav class="w-full max-w-md bg-white round-lg border-slate-200 p-8 shadow-md">
+        <h1 class="text-3xl font-bold text-center-slate-800">Homeventory</h1>
+        <form action="/logout" method="POST" class="mt-4">
+            {{ csrf_field() }}
+            <button type="submit" class="text-slate-700 hover:text-slate-500">Logout</button>
+        </form>
+    </nav>
+    <div class="w-full max-w-md bg-white round-lg border-slate-200 p-8 shadow-md">
+        <h1 class="text-3xl font-bold text-center-slate-800">Dashboard</h1>
+        <p class="text-center-slate-500">Selamat datang di Homeventory</p>
+    </div>
+</body>
+</html>
